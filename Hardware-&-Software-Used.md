@@ -1,4 +1,4 @@
-# Compatable Hardware Used:
+### Compatable Hardware Used:
 **These components have been hand picked for price to performance ratio**
 
 > ### Raspberry Pi Zero 2W
