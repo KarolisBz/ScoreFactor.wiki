@@ -25,3 +25,17 @@ Red - Green - Black where red is the positive and black is the ground
 > ### Micro SD Card
 * any micro sd card with 16GB or more
 * The faster the read / write speed the better the pi preformance and boot speed, this tapers off at about 90MB/s write speed
+
+> ### USB power supply
+* Power Bank with strict 5V
+* For the development of the project we used 10,000mAh power bank but 2000 would suffice
+
+> ### Modified USB wire
+* Basic USB cable cut to expose wire
+* Stripped insulation from inner wires for better contact
+
+> ### RGB Matrix Bonnet
+* Originally we used a custom made matrix bonnet
+* opted for off the shelf Adafruit RGB matrix Bonnet, this requires Ada hat mapping inside the display.c src file
+* https://www.digikey.ie/en/products/detail/adafruit-industries-llc/3211/8535237?srsltid=AfmBOooLG8nVw0lswkEwQbvPcLqpCKkhMEi57N57swr6zHigmHh0R1h2
+![image](https://github.com/user-attachments/assets/2ec96eec-0c0f-4907-9039-e7995ff3ae1e)
