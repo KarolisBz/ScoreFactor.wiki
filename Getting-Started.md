@@ -1,4 +1,3 @@
-#  Overview
 This Guide will walk you through setting up and running the prototype for **_Development_**
 
 ### 🧰 What You’ll Need
