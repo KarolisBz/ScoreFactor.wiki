@@ -2,7 +2,7 @@
 
 - [Home](overview)
 - [Getting Started](Getting-Started)
-- [Hardware Used](Hardware-Used)
+- [Hardware  & Software Used](Hardware-&-Software-Used)
 - [Flash & Play Guide](Flash-&-Play-Guide)
 - [Project Architecture](Project-Architecture)
 - [Credits](Credits)
