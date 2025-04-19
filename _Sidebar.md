@@ -2,7 +2,7 @@
 
 - [Home](overview)
 - [Getting Started](Getting-Started)
-- [Pi Setup](Pi-Setup)
+- [Flash & Play Guide](Flash-&-Play-Guide)
 - [Project Architecture](Project-Architecture)
 - [Credits](Credits)
 
