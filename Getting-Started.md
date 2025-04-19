@@ -14,4 +14,4 @@ This Guide will walk you through setting up and running the prototype for **_Dev
 * Raspberry Pi OS 64bit
 * This Github (to clone the repo)
 
-Further details can be found at [Hardware & Software Used](https://github.com/KarolisBz/ScoreFactor/wiki/Hardware-&-Software-Used)
+Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Hardware-Used)
