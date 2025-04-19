@@ -11,6 +11,7 @@
 * note: for DFR0027 sensors the wires connecting to the PI need their order be switched to 
 Red - Green - Black where red is the positive and black is the ground
 * These vibration sensors have a very small active window and require a fast compiled programming langague like C to be detectable by the GPIO pins
+
 ![image](https://github.com/user-attachments/assets/e4fddff0-eeb3-4d14-bf47-7819f140f823)
 ![image](https://github.com/user-attachments/assets/a5a7f2fe-b6e4-42c1-9c9c-62462bd9de78)
 
