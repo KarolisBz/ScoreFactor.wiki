@@ -16,7 +16,9 @@ This Guide will walk you through setting up and running the prototype for **_Dev
 
 Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Hardware-Used)
 
-### Installing
+***
+
+### ⬇️ Installing
 1. go to pi/home
 ```
 cd ~/pi/home
@@ -65,3 +67,34 @@ make
 ```
 sudo ./build/run --led-slowdown-gpio=2
 ```
+
+***
+
+### 🧑🏻‍💻 IDE & Development
+* The Raspberry Pi Zero 2W has limited memory and may struggle with SSH-based tools that attempt to download and run extensions on the Pi—such as Visual Studio Code's Remote SSH.
+
+**For a smoother experience:**
+* Use only essential extensions in your IDE, or
+* Use the built-in nano editor directly via the Pi's CLI.
+* Alternatively, you can edit the code on your PC and sync it to the Pi when you're ready to compile.
+```
+-- sync an entire folder:
+rsync -avz ./pi-controller username@ip-address:/home/A3/
+```
+
+***
+
+**To transfer files from your Raspberry Pi to your Windows PC using WSL, you can use the following scp command:**
+```
+scp -r A3@raspberrypi-ip:~/pi-controller/build/. /mnt/c/Users/PC-USER/Desktop/
+```
+* **NOTES**
+* /mnt/c/Users — This is how WSL accesses your Windows file system. You can change the destination path to wherever you want the files to be saved.
+* PC-USER — Replace this with your actual Windows username.
+* pi-user — Replace this with your Pi's username (e.g., pi or A3).
+* raspberrypi-ip — Replace with the IP address of your Raspberry Pi.
+* ~/pi-controller/build/. — This is the source directory on the Pi that you're copying from. You can change it to any other directory if needed.
+
+
+
+
