@@ -18,31 +18,50 @@ Further details can be found at [Hardware Used](https://github.com/KarolisBz/Sco
 
 ### Installing
 1. go to pi/home
+```
+cd ~/pi/home
+```
 
 2. Clone the repository
-`git clone https://github.com/KarolisBz/ScoreFactor.git`
+```
+git clone https://github.com/KarolisBz/ScoreFactor.git
+```
 
 3. Fetch the submodules
-`git submodule update --init --recursive`
+```
+cd ScoreFactor
+git submodule update --init --recursive
+```
 
 4. navigate to pi-controller inside Repo
-`cd ScoreFactor/pi-controller`
+```
+cd ScoreFactor/pi-controller
+```
 
 5. Clean old binaries
-`make clean`
+```
+make clean
+```
 
 6. compile pigpio library
-`cd lib/pigpio
-make`
+```
+cd lib/pigpio
+make
+```
 
 7. make rpi-rgb-led-matrix
-`cd ..
-cd rpi-rgb-led-matrix
-make`
+```
+cd ../rpi-rgb-led-matrix
+make
+```
 
 8. make Score Factor binaries
-`cd ../../
-make`
+```
+cd ../../
+make
+```
 
 9. You can run the file with the following command
-`sudo ./build/run --led-slowdown-gpio=2`
+```
+sudo ./build/run --led-slowdown-gpio=2
+```
