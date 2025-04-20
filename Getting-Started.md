@@ -11,7 +11,7 @@ This Guide will walk you through setting up and running the prototype for **_Dev
 * RGB Matrix Bonnet
 
 **Software:**
-* Raspberry Pi OS 64bit
+* Raspberry Pi OS 64bit <- preferably LITE version to improve performance
 * This Github (to clone the repo)
 
 Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Hardware-Used)
