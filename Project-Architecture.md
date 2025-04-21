@@ -1,5 +1,6 @@
 ## Software Architecture Outline
-![Score Factor Architecture](https://github.com/user-attachments/assets/6df6359f-29ca-4dc8-9377-da9da8b44986)
+![Score Factor Architecture (1)](https://github.com/user-attachments/assets/b97392e6-27d4-4d35-bea7-d82e9d89147e)
+
 
 ### C Project File System
 ```
