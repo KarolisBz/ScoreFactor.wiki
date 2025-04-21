@@ -24,12 +24,12 @@ sudo apt install build-essential
 ```
 
 
-Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Project-Architecture#c-project-file-system)
+Further details can be found at [Hardware Used](Hardware-Used)
 
 ***
 
 ### 🔌 Test-rig Hardware Setup
-Hardware diagram can be found at [diagram](hardware-architecture-outline)
+Hardware diagram can be found at [diagram](Project-Architecture#c-project-file-system)
 
 1. Connect your RGB matrix bonnet to your pi
 2. Connect the vibration sensors to the bonnet, make sure the wires connect as image below: Red = power, green = signal, black = ground
