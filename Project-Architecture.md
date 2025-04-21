@@ -3,7 +3,7 @@
 
 ### C Project File System
 ```
-pi-Controller *<- where all C code is stored, cloned to the PI*
+pi-Controller <- where all C code is stored, cloned to the PI*
 |
 |
 --->
