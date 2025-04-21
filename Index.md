@@ -1,6 +1,6 @@
 ### Score Factor Wiki Index
 
-- [Home](overview)
+- [Home](Home)
 - [Getting Started](Getting-Started)
 - [Hardware Used](Hardware-Used)
 - [Run On Boot](Run-On-Boot)
