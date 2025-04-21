@@ -13,6 +13,7 @@
 
 > Lecturers
 - **Martin Hynes** - For helping us troubleshoot the vibration sensors and guiding us toward an effective solution.
+- **Eddie Dunbar** - For getting us in contact with Patrick and providing hardware components
 - **Patrick Mongan** - For assisting with the initial setup and wiring of the hardware components.
 
 > Lab Technicians
