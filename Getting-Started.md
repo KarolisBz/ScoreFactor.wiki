@@ -96,6 +96,9 @@ scp -r A3@raspberrypi-ip:~/pi-controller/build/. /mnt/c/Users/PC-USER/Desktop/
 * raspberrypi-ip — Replace with the IP address of your Raspberry Pi.
 * ~/pi-controller/build/. — This is the source directory on the Pi that you're copying from. You can change it to any other directory if needed.
 
+***
+### 🧑‍🎨 Project Modification
+For easy modification, I have described the project Architecture at [Project Architecture](Project-Architecture) which contains both the code structure and how it interacts with the hardware.
 
 
 
