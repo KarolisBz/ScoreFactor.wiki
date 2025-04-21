@@ -29,6 +29,8 @@ Further details can be found at [Hardware Used](https://github.com/KarolisBz/Sco
 ***
 
 ### 🔌 Test-rig Hardware Setup
+Hardware diagram can be found at [diagram](hardware-architecture-outline)
+
 1. Connect your RGB matrix bonnet to your pi
 2. Connect the vibration sensors to the bonnet, make sure the wires connect as image below: Red = power, green = signal, black = ground
 <img src="https://github.com/user-attachments/assets/1f1e27dc-36d9-469e-b8c1-ab496a21a338" width="500" />
