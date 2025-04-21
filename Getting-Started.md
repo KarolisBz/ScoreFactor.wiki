@@ -10,6 +10,7 @@
 * USB power supply
 * Modified USB wire
 * RGB Matrix Bonnet
+* Small Phillips Screwdriver
 
 **Software:**
 * Raspberry Pi OS 64bit <- preferably LITE version to improve performance
@@ -26,6 +27,26 @@ sudo apt install build-essential
 Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Hardware-Used)
 
 ***
+
+### 🔌 Test-rig Hardware Setup
+1. Connect your RGB matrix bonnet to your pi
+2. Connect the vibration sensors to the bonnet, make sure the wires connect as image below: Red = power, green = signal, black = ground
+<img src="https://github.com/user-attachments/assets/1f1e27dc-36d9-469e-b8c1-ab496a21a338" width="500" />
+
+3. Connect your stripped USB to power
+<img src="https://github.com/user-attachments/assets/40d9a11d-a9c8-488f-b975-d3fefba7a83e" width="500" />
+
+4. Connect your 16 pin matrix to your led screen and Pi, ensure positive (red) part is in place like image
+<img src="https://github.com/user-attachments/assets/1ec1bcb9-adca-41c7-8841-8ad0589837a5" width="500" />
+
+5. connect led power cables to power connector
+<img src="https://github.com/user-attachments/assets/678e4a10-7aa2-43c6-bfda-30eda19fcadc" width="500" />
+
+6. insert your SD card
+7. Plug in power bank to USB
+
+***
+
 
 ### ⬇️ Installing
 1. go to pi/home
