@@ -24,7 +24,7 @@ sudo apt install build-essential
 ```
 
 
-Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Hardware-Used)
+Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Project-Architecture#c-project-file-system)
 
 ***
 
