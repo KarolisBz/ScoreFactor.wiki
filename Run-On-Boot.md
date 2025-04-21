@@ -16,7 +16,7 @@ After=network.target
 
 [Service]
 # Start pigpiod before running the main application
-ExecStart=/usr/bin/sudo /home/A3/pi-controller/build/run --led-slowdown-gpio=2
+ExecStart=/home/A3/pi-controller/build/run --led-slowdown-gpio=2
 StandardOutput=syslog
 StandardError=syslog
 User=root
