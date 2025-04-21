@@ -2,7 +2,7 @@
 * To run on boot you need to create a service e.g. scorefactor.service
 * The current code needs root permissions to run
 
-### Guide
+## Guide
 1. Create a systemd Service File
 ```
 sudo nano /etc/systemd/system/scorefactor.service
@@ -29,7 +29,7 @@ WantedBy=multi-user.target
 
 3. Reboot Device
 
-### Debugging
+## Debugging
 * To check status of service
 ```
 sudo systemctl status scorefactor
