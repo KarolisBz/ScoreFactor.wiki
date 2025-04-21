@@ -96,12 +96,12 @@ make
 ```
 
 9. You can run the file with the following command
-* use led-slowdown-gpi=2 to slowdown the gpio pins to reduce noise on the LED matrix
-
-10. You can run program on boot via the guide here: [boot guide](Run-On-Boot)
 ```
 sudo ./build/run --led-slowdown-gpio=2
 ```
+* use led-slowdown-gpi=2 to slowdown the gpio pins to reduce noise on the LED matrix
+
+10. You can run program on boot via the guide here: [boot guide](Run-On-Boot)
 
 ***
 
