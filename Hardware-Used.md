@@ -33,6 +33,7 @@ Red - Green - Black where red is the positive and black is the ground
 > ### Modified USB wire
 * Basic USB cable cut to expose wire
 * Stripped insulation to expose inner wires
+![image](https://github.com/user-attachments/assets/6fb2e9a0-4049-45d9-a220-246544944e14)
 
 > ### RGB Matrix Bonnet
 * Initially used a custom matrix bonnet
