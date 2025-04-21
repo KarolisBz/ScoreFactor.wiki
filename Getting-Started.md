@@ -1,7 +1,9 @@
 **This Guide will walk you through setting up and running the prototype for **_Development_**.**
 > If you only want to install the working software on an existing setup, you can find out how to here [Flash & Play Guide](Flash-&-Play-Guide).
 
+***
 ### 🧰 What You’ll Need
+***
 **Hardware:**
 * 1 × Raspberry Pi Zero 2W 
 * 5 × Digital Vibration sensors
@@ -27,8 +29,9 @@ sudo apt install build-essential
 Further details can be found at [Hardware Used](Hardware-Used)
 
 ***
-
 ### 🔌 Test-rig Hardware Setup
+***
+
 Hardware diagram can be found at [diagram](Project-Architecture#c-project-file-system)
 
 1. Connect your RGB matrix bonnet to your pi
@@ -47,10 +50,10 @@ Hardware diagram can be found at [diagram](Project-Architecture#c-project-file-s
 6. insert your SD card
 7. Plug in power bank to USB
 
+
 ***
-
-
 ### ⬇️ Installing
+***
 1. go to pi/home
 ```
 cd ~/pi/home
@@ -103,9 +106,11 @@ sudo ./build/run --led-slowdown-gpio=2
 
 10. You can run program on boot via the guide here: [boot guide](Run-On-Boot)
 
+
+***
+### 🧑🏻‍💻 IDE & Development
 ***
 
-### 🧑🏻‍💻 IDE & Development
 * The Raspberry Pi Zero 2W has limited memory and may struggle with SSH-based tools that attempt to download and run extensions on the Pi—such as Visual Studio Code's Remote SSH.
 
 **For a smoother experience:**
@@ -130,8 +135,10 @@ scp -r A3@raspberrypi-ip:~/pi-controller/build/. /mnt/c/Users/PC-USER/Desktop/
 * raspberrypi-ip — Replace with the IP address of your Raspberry Pi.
 * ~/pi-controller/build/. — This is the source directory on the Pi that you're copying from. You can change it to any other directory if needed.
 
+
 ***
 ### 🧑‍🎨 Project Modification
+***
 For easy modification, I have described the project Architecture at [Project Architecture](Project-Architecture) which contains both the code structure and how it interacts with the hardware.
 
 
