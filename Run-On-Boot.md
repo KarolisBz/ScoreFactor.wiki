@@ -12,10 +12,9 @@ sudo nano /etc/systemd/system/scorefactor.service
 ```
 [Unit]
 Description=My Application
-After=network.target
+After=network.target #only if your program needs wifi, this one doesn't (yet)
 
 [Service]
-# Start pigpiod before running the main application
 ExecStart=/home/A3/pi-controller/build/run --led-slowdown-gpio=2
 StandardOutput=syslog
 StandardError=syslog
