@@ -36,7 +36,7 @@ Further details can be found at [Hardware Used](https://github.com/KarolisBz/Sco
 3. Connect your stripped USB to power
 <img src="https://github.com/user-attachments/assets/40d9a11d-a9c8-488f-b975-d3fefba7a83e" width="500" />
 
-4. Connect your 16 pin matrix to your led screen and Pi, ensure positive (red) part is in place like image
+4. Connect your 16 pin matrix to your led screen and Pi, insure positive (red) part is in place like image
 <img src="https://github.com/user-attachments/assets/1ec1bcb9-adca-41c7-8841-8ad0589837a5" width="500" />
 
 5. connect led power cables to power connector
