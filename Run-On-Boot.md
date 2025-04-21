@@ -1,5 +1,6 @@
 ## Example Code to run on boot
 To run on boot you need to create a service e.g. scorefactor.service
+The current code needs root permissions to run
 
 ### Guide
 1. Create a systemd Service File
