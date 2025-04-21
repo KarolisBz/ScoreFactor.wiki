@@ -1,5 +1,5 @@
-This Guide will walk you through setting up and running the prototype for **_Development_**
-If you only want to install the working software on an existing setup, you can find out how to here [Flash & Play Guide](Flash-&-Play-Guide)
+**This Guide will walk you through setting up and running the prototype for **_Development_**.**
+> If you only want to install the working software on an existing setup, you can find out how to here [Flash & Play Guide](Flash-&-Play-Guide).
 
 ### 🧰 What You’ll Need
 **Hardware:**
