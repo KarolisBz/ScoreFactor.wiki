@@ -1,6 +1,6 @@
 ### Score Factor
 
-- [Home](overview)
+- [Home](Home)
 - [Getting Started](Getting-Started)
 - [Run On Boot](Run-On-Boot)
 - [Hardware Used](Hardware-Used)
