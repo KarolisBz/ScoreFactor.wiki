@@ -9,7 +9,7 @@
 
 ## 🙏 Acknowledgments
 > Supervisors
-- **Damien Costello** - For booking rooms, guiding us through the PPIT module, keeping us on track, and providing thoughtful ideas throughout the project.
+- **Damien Costello** - For booking rooms, guiding us through the PPIT module, keeping us on track, providing thoughtful ideas throughout the project and getting us required equipment and help.
 
 > Lecturers
 - **Martin Hynes** - For helping us troubleshoot the vibration sensors and guiding us toward an effective solution.
