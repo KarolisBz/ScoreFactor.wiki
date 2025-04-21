@@ -1,4 +1,4 @@
-### This project uses carefully selected components to optimize performance, affordability, and ease of integration. Below is a breakdown of the hardware used and key considerations for setup.
+## This project uses carefully selected components to optimize performance, affordability, and ease of integration. Below is a breakdown of the hardware used and key considerations for setup.
 
 > ### Raspberry Pi Zero 2W
 * https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/
