@@ -14,6 +14,14 @@ This Guide will walk you through setting up and running the prototype for **_Dev
 * Raspberry Pi OS 64bit <- preferably LITE version to improve performance
 * This Github (to clone the repo)
 
+**Dependencies**
+* Make sure you have build-essentials installed to compile the libraries below
+```
+sudo apt update
+sudo apt install build-essential cmake git
+```
+
+
 Further details can be found at [Hardware Used](https://github.com/KarolisBz/ScoreFactor/wiki/Hardware-Used)
 
 ***
