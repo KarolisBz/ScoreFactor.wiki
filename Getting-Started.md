@@ -18,7 +18,7 @@ This Guide will walk you through setting up and running the prototype for **_Dev
 * Make sure you have build-essentials installed to compile the libraries below
 ```
 sudo apt update
-sudo apt install build-essential cmake git
+sudo apt install build-essential
 ```
 
 
