@@ -4,4 +4,4 @@ The core functionality of Score Factor involves a net integrated with impact sen
 
 The prototype is powered by a **Raspberry Pi 02W** and implemented in **C**. Score Factor serves as a prototype and **destructive test** for a more extensive system, which will include a companion mobile application (currently under development) enabling Bluetooth connectivity for features such as remote competitive play, including inter-school matches and real-time score sharing.
 
-**You can find the wiki index here [Wiki Index](Index)
+**You can find the wiki index here:** [Wiki Index](Index)
