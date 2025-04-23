@@ -3,7 +3,7 @@
 - **Karolis Bandziulis**
 - **Nathan Buyrchiyev**
 
-## 🤝 Partners
+## 🤝 Project Owners
 - This project was commissioned by Mark and Mike
 - They designed and built the custom scoreboard hardware as well as helped wire them.
 
